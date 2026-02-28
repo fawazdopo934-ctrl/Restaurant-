@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxeDine | Premium Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar">
+      <div class="logo"><i class="fa-solid fa-utensils"></i> LuxeDine</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li>
+          <a href="#home" class="active"
+            ><i class="fa-solid fa-house"></i> Home</a
+          >
+        </li>
+        <li>
+          <a href="#menu"><i class="fa-solid fa-book-open"></i> Menu</a>
+        </li>
+        <li>
+          <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+        </li>
+        <li>
+          <a href="#reservation"
+            ><i class="fa-solid fa-calendar-check"></i> Reservations</a
+          >
+        </li>
+        <li>
+          <a href="#footer"><i class="fa-solid fa-phone"></i> Contact</a>
+        </li>
+        <li>
+          <a href="#" class="btn"
+            ><i class="fa-solid fa-chair"></i> Book Table</a
+          >
+        </li>
+      </ul>
+
+      <!-- Toggle Button -->
+      <div class="menu-toggle" id="menuToggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Home Section Start -->
+    <section class="home" id="home">
+      <div class="home-content">
+        <h1>Welcome to <span>LuxeDine</span></h1>
+        <p>Experience fine dining with exquisite flavors and luxury vibes.</p>
+        <div class="home-buttons">
+          <a href="#menu" class="btn"
+            ><i class="fa-solid fa-book-open"></i> Explore Menu</a
+          >
+          <a href="#reservation" class="btn-outline"
+            ><i class="fa-solid fa-chair"></i> Book Table</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section Start -->
+    <section class="menu" id="menu">
+      <div class="section-title">
+        <h2>Our <span>Menu</span></h2>
+        <p>Discover our chef’s special dishes crafted with love and passion.</p>
+      </div>
+
+      <div class="menu-container">
+        <!-- Menu Item 1 -->
+        <div class="menu-item">
+          <img src="images/Italian_Pasta.png" alt="Pasta" />
+          <h3>Italian Pasta</h3>
+          <p class="price">₹499</p>
+        </div>
+
+        <!-- Menu Item 2 -->
+        <div class="menu-item">
+          <img src="images/pizza.png" alt="Pizza" />
+          <h3>Cheese Pizza</h3>
+          <p class="price">₹399</p>
+        </div>
+
+        <!-- Menu Item 3 -->
+        <div class="menu-item">
+          <img src="images/burger.png" alt="Burger" />
+          <h3>Classic Burger</h3>
+          <p class="price">₹299</p>
+        </div>
+
+        <!-- Menu Item 4 -->
+        <div class="menu-item">
+          <img src="images/Chocolate.png" alt="Dessert" />
+          <h3>Chocolate Dessert</h3>
+          <p class="price">₹199</p>
+        </div>
+
+        <!-- Menu Item 5 -->
+        <div class="menu-item">
+          <img src="images/green-Salad.png" alt="Salad" />
+          <h3>Fresh Salad</h3>
+          <p class="price">₹249</p>
+        </div>
+
+        <!-- Menu Item 6 -->
+        <div class="menu-item">
+          <img src="images/Soup.png" alt="Soup" />
+          <h3>Hot Soup</h3>
+          <p class="price">₹179</p>
+        </div>
+
+        <!-- Menu Item 7 -->
+        <div class="menu-item">
+          <img src="images/Steak.png" alt="Steak" />
+          <h3>Grilled Steak</h3>
+          <p class="price">₹699</p>
+        </div>
+
+        <!-- Menu Item 8 -->
+        <div class="menu-item">
+          <img src="images/Juice.png" alt="Juice" />
+          <h3>Fresh Juice</h3>
+          <p class="price">₹149</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section Start -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-image">
+          <img src="images/our_about.jpg" alt="About Our Restaurant" />
+        </div>
+        <div class="about-text">
+          <h2>About <span>Us</span></h2>
+          <p>
+            Welcome to <strong>Foodies Paradise</strong>, where flavors come
+            alive! Our chefs bring you the finest recipes made with love and
+            fresh ingredients. From classic dishes to modern creations, we aim
+            to serve food that warms your heart.
+          </p>
+          <p>
+            Established in 2020, we’ve become a favorite destination for
+            families, friends, and food lovers who enjoy premium taste in a cozy
+            atmosphere.
+          </p>
+          <a href="#menu" class="btn"
+            >Explore Menu <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Reservation Section Start -->
+    <section class="reservation" id="reservation">
+      <div class="reservation-container">
+        <!-- Left Side Image -->
+        <div class="reservation-image">
+          <img src="images/herobg.png" alt="Reserve Table" />
+        </div>
+
+        <!-- Right Side Content -->
+        <div class="reservation-content">
+          <h2>Reserve a <span>Table</span></h2>
+          <p>
+            Book your table now and enjoy a premium dining experience at
+            LuxeDine. Click the button below to reserve your spot instantly.
+          </p>
+          <a href="#contact" class="btn"
+            ><i class="fas fa-utensils"></i> Reserve Now</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- Reservation Section End -->
+
+    <!-- Footer Start -->
+    <footer class="footer section" id="footer">
+      <div class="footer-container">
+        <!-- About -->
+        <div class="footer-about">
+          <a href="#" class="footer-logo">LuxeDine</a>
+          <p class="footer-description">
+            Delicious food delivered fresh to your door.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="footer-social"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="footer-social"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-links">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#">Delivery</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Fast Food</a></li>
+            <li><a href="#">Reserve Your Spot</a></li>
+          </ul>
+        </div>
+
+        <!-- Information -->
+        <div class="footer-links">
+          <h3>Information</h3>
+          <ul>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div class="footer-contact">
+          <h3>Contact</h3>
+          <ul>
+            <li>123 Luxe Street</li>
+            <li>City, Country</li>
+            <li>Phone: +91 777-888-999</li>
+            <li>Email: info@luxedine.com</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-copy">&#169; 2025 LuxeDine. All rights reserved.</p>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
